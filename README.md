@@ -1,5 +1,7 @@
 # 推箱子 · Sokoban
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 纯 Java Swing 实现，无任何外部依赖，单文件即可运行。内置 6 个关卡，难度逐关递增。
 
 ## 运行
